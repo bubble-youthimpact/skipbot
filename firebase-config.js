@@ -8,10 +8,10 @@
  * 비워 두면(apiKey가 "") 제보를 저장할 수 없어 오류 안내가 나옵니다.
  */
 window.SKIPBOT_FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: "",
+  apiKey: "AIzaSyDh6eudWqIOK1TtZ2tBQa2kXKx45B2-ikQ",
+  authDomain: "skipbot-94f2c.firebaseapp.com",
+  projectId: "skipbot-94f2c",
+  storageBucket: "skipbot-94f2c.firebasestorage.app",
+  messagingSenderId: "597873120742",
+  appId: "1:597873120742:web:4544b3f27cacad033bf227",
 };
