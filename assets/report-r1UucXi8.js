@@ -1,0 +1,1 @@
+import{t as e}from"./page-shell-BafJ2m1U.js";import{t}from"./report-form-B2AMQxH9.js";import{s as n}from"./index-DbFBL8xm.js";var r=n();function i(){return(0,r.jsx)(e,{title:`바뀐 번호와 순서를 알려 주세요`,intro:`회사들은 ARS 메뉴를 자주 바꿔요. 알려 주시면 확인해서 앱에 반영할게요. 앱이나 서비스에 대한 의견도 여기로 보내 주세요.`,children:(0,r.jsx)(`div`,{className:`mt-12`,children:(0,r.jsx)(t,{})})})}export{i as component};
